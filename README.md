@@ -9,3 +9,7 @@ sinkronisasi harga dari beranda ke halaman booking abis mencet tautan (pesan)
 perhitungan DP diubah menjadi 50% ngikut harga total periode
 update bikin mekanisme pembayaran sisa tagihan (pelunasan) di web
 update bikin proses verifikasi pelunasan (tampilan admin)
+
+last update: (17/12/2026)
+bikin pop up ketika user ingin batalin pesanan booking
+benerin dp yang tadinya 50% harga total jadi tetep 50.000
